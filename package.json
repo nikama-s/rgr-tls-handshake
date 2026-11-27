@@ -1,0 +1,10 @@
+{
+  "name": "tls-handshake-imitation",
+  "version": "1.0.0",
+  "description": "РГР: імітація TLS/SSL рукостискання та передача даних по захищеному каналу",
+  "scripts": {
+    "server": "node server.js",
+    "client": "node client.js"
+  },
+  "license": "MIT"
+}
